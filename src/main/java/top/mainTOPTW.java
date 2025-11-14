@@ -10,6 +10,8 @@ public class mainTOPTW {
 
     public static void main(String[] args) {
         
+        nuevaFunc();
+
         String[] instances = new String[29];
         
         instances[0] = "c101.txt"; instances[3] = "c104.txt"; instances[6] = "c107.txt";
@@ -36,6 +38,14 @@ public class mainTOPTW {
             grasp.GRASP(10000, 5);
             grasp.GRASP(10000, 7);
             System.out.println("");
+        }
+    }
+
+    //NUEVA FUNCIONALIDAD
+
+    public static void nuevaFunc (){
+        for (int i = 0; i>=10; i++){
+            System.out.println(i);
         }
     }
     
